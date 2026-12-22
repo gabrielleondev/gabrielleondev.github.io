@@ -91,7 +91,7 @@
     "toolkit.l2": "Calidad",
     "toolkit.l2v": "revisión de políticas y registros exactos a gran volumen",
 
-    "exp.title": "Experiencia Científica",
+    "exp.title": "Experiencia",
     "exp.w1": "2026–presente",
     "exp.r1": "Miembro del grupo (GICIG)",
     "exp.o1": "Grupo de Inmunología Celular e Inmunogenética (GICIG) · SIU, Facultad de Medicina, Universidad de Antioquia · Medellín",

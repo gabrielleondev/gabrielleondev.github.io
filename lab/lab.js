@@ -69,7 +69,7 @@
 
     "toolkit.title": "Tabla periódica de mis herramientas",
 
-    "exp.title": "Experiencia Científica", "exp.w1": "2026–presente",
+    "exp.title": "Experiencia", "exp.w1": "2026–presente",
     "exp.r1": "Miembro del grupo (GICIG)",
     "exp.o1": "Grupo de Inmunología Celular e Inmunogenética (GICIG) · SIU, Facultad de Medicina, Universidad de Antioquia · Medellín",
     "exp.t1": "Miembro del grupo desde 2026.",
