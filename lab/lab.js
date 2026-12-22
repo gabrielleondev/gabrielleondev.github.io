@@ -35,14 +35,15 @@
     "about.f4k": "Intereses", "about.f4v": "Transcriptómica huésped–patógeno, enfermedades infecciosas, IA en biología",
 
     "research.title": "Investigación", "research.status": "En curso",
-    "research.ptitle": "Interferón tipo I en tuberculosis y leishmaniasis cutánea",
-    "research.p1": "Dos infecciones muy distintas comparten una misma célula hospedera: el macrófago. Este proyecto busca qué parte de la respuesta de interferón tipo I en sangre es común a la tuberculosis y a la leishmaniasis cutánea, qué parte es propia de cada enfermedad y si esa respuesta sigue el resultado del tratamiento.",
-    "research.p2": "La primera fase reanaliza cohortes públicas de tuberculosis. Cada cohorte se analiza por separado, y cada hallazgo se vuelve a probar en estudios independientes antes de darlo por válido.",
+    "research.ptitle": "Firmas de interferón tipo I en tuberculosis",
+    "research.p1": "Este proyecto examina señales de expresión génica del hospedero asociadas con tuberculosis activa, infección latente y respuesta al tratamiento. Es la fase de tuberculosis de una línea de investigación más amplia sobre leishmaniasis cutánea.",
+    "research.p2": "El trabajo actual reanaliza cohortes públicas de RNA-seq y microarreglos, puntúa cada cohorte por separado y comprueba los hallazgos en estudios independientes.",
     "research.s1t": "Cohortes públicas", "research.s1d": "Datos de RNA-seq y microarreglos de NCBI GEO",
     "research.s2t": "Puntajes por conjunto de genes", "research.s2d": "z-scores dentro de cada cohorte, sin mezclar estudios",
     "research.s3t": "Desempeño diagnóstico", "research.s3d": "Curvas ROC con intervalos de confianza por bootstrap",
     "research.s4t": "Validación independiente", "research.s4d": "Cada resultado se comprueba de nuevo en otras cohortes",
-    "research.note": "Reproducible en Python y en R. Por ahora el repositorio es privado, hasta que se publiquen los resultados.",
+    "research.note": "Reproducible en Python y R. El repositorio de análisis es privado mientras se preparan los resultados.",
+    "research.repoLink": "Ver repositorio privado",
     "research.hmShuffled": "muestras desordenadas", "research.hmClustering": "agrupando…",
     "research.hmClustered": "agrupadas · k = 3", "research.hmAxis": "genes × muestras",
 
@@ -53,9 +54,12 @@
     "ai.l3": "Modelos que un biólogo pueda leer y cuestionar",
     "ai.in": "genes", "ai.hidden": "capas ocultas", "ai.out": "fenotipo",
 
-    "projects.title": "Otros proyectos",
+    "projects.title": "Proyectos",
     "projects.ogl": "Un editor de escenas 3D escrito en Python con OpenGL. Carga modelos .obj con texturas y colores por vértice, los mueve con gizmos en pantalla, agrega luces de colores y permite recorrer la escena con una cámara tipo FPS. Las escenas se guardan en JSON para que otros programas las carguen.",
     "projects.tag3d": "Gráficos 3D", "projects.view": "Ver en GitHub",
+    "projects.scTitle": "Atlas unicelular de la infección por dengue",
+    "projects.scText": "Reanálisis entre cohortes de datos públicos de RNA-seq unicelular de PBMC, integrando estudios de Colombia, Tailandia y una cohorte DENV-1 para explorar estados inmunitarios reproducibles.",
+    "projects.scTag": "RNA-seq unicelular", "projects.privateRepo": "Ver repositorio privado",
     "projects.soonTitle": "Vienen más", "projects.soon": "Aquí irán apareciendo nuevos análisis y herramientas a medida que los publique en GitHub.",
     "projects.all": "Todos los repositorios",
 
