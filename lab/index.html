@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="lab.css?v=4">
+  <link rel="stylesheet" href="lab.css?v=5">
   <script>
     (function () {
       var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -40,6 +40,7 @@
       <nav class="nav__links" id="nav-links" aria-label="Main">
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#scientific" data-i18n="nav.scientific">Scientific</a>
         <a href="#ai" data-i18n="nav.ai">AI × Bio</a>
         <a href="#toolkit" data-i18n="nav.toolkit">Toolkit</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -180,11 +181,41 @@
       </div>
     </section>
 
+    <!-- SCIENTIFIC PROJECTS -->
+    <section class="section section--grid" id="scientific" aria-labelledby="scientific-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-id">&gt;seq_03 | scientific</p>
+          <h2 class="sec-title" id="scientific-title" data-i18n="scientific.title">Scientific</h2>
+        </header>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__body">
+              <p class="card__code">IFN-I · tuberculosis · GEO</p>
+              <h3 class="card__title" data-i18n="scientific.tbTitle">Type I Interferon Signatures in Tuberculosis</h3>
+              <p class="card__text" data-i18n="scientific.tbText">Reanalysis and independent validation of type I interferon signatures across public tuberculosis cohorts.</p>
+              <ul class="tags tags--sm"><li>RNA-seq</li><li>Microarrays</li><li>Python</li><li>R</li></ul>
+              <a class="link-arrow" href="https://github.com/gabrielleondev/Type-I-Interferon-Signatures-in-Tuberculosis"><span data-i18n="scientific.privateRepo">View private repository</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__body">
+              <p class="card__code">scRNA-seq · dengue · cross-cohort</p>
+              <h3 class="card__title" data-i18n="scientific.scTitle">Single-Cell Atlas of Dengue Infection</h3>
+              <p class="card__text" data-i18n="scientific.scText">A cross-cohort reanalysis of public PBMC single-cell RNA-seq data from Colombia, Thailand and a DENV-1 cohort.</p>
+              <ul class="tags tags--sm"><li>Python</li><li>Scanpy</li><li>scVI</li><li data-i18n="scientific.scTag">Single-cell RNA-seq</li></ul>
+              <a class="link-arrow" href="https://github.com/gabrielleondev/scRNAseq-Infeccion"><span data-i18n="scientific.privateRepo">View private repository</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- AI x BIO -->
     <section class="section" id="ai" aria-labelledby="ai-title">
       <div class="wrap grid-2 grid-2--ai">
         <header class="sec-head">
-          <p class="sec-id">&gt;seq_03 | ai × bio</p>
+          <p class="sec-id">&gt;seq_04 | ai × bio</p>
           <h2 class="sec-title" id="ai-title" data-i18n="ai.title">AI × Biology</h2>
           <p class="prose reveal" data-i18n="ai.p1">Where I'm heading: machine learning on biological data. Expression profiles are thousands of measurements per patient — the kind of signal models are good at, as long as every result is validated as carefully as in the lab.</p>
           <ul class="checklist reveal">
@@ -208,8 +239,8 @@
     <section class="section section--grid" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <header class="sec-head">
-          <p class="sec-id">&gt;seq_04 | projects</p>
-          <h2 class="sec-title" id="projects-title" data-i18n="projects.title">Projects</h2>
+          <p class="sec-id">&gt;seq_05 | projects</p>
+          <h2 class="sec-title" id="projects-title" data-i18n="projects.title">Other Projects</h2>
         </header>
         <div class="cards">
           <article class="card reveal">
@@ -228,13 +259,12 @@
               <a class="link-arrow" href="https://github.com/gabrielleondev/OpenGL-WIII-Editor"><span data-i18n="projects.view">View on GitHub</span> <span aria-hidden="true">→</span></a>
             </div>
           </article>
-          <article class="card reveal">
+          <article class="card card--soon reveal">
             <div class="card__body">
-              <p class="card__code">scRNA-seq · dengue · cross-cohort</p>
-              <h3 class="card__title" data-i18n="projects.scTitle">Single-cell atlas of dengue infection</h3>
-              <p class="card__text" data-i18n="projects.scText">A cross-cohort reanalysis of public PBMC single-cell RNA-seq data, integrating studies from Colombia, Thailand and a DENV-1 cohort to examine reproducible immune-cell states.</p>
-              <ul class="tags tags--sm"><li>Python</li><li>Scanpy</li><li>scVI</li><li data-i18n="projects.scTag">Single-cell RNA-seq</li></ul>
-              <a class="link-arrow" href="https://github.com/gabrielleondev/scRNAseq-Infeccion"><span data-i18n="projects.privateRepo">View private repository</span> <span aria-hidden="true">→</span></a>
+              <p class="card__code">$ git log --oneline<br><span>…</span></p>
+              <h3 class="card__title" data-i18n="projects.soonTitle">More on the way</h3>
+              <p class="card__text" data-i18n="projects.soon">New analyses and tools will show up here as I publish them on GitHub.</p>
+              <a class="link-arrow" href="https://github.com/gabrielleondev?tab=repositories"><span data-i18n="projects.all">All repositories</span> <span aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
@@ -245,7 +275,7 @@
     <section class="section" id="toolkit" aria-labelledby="toolkit-title">
       <div class="wrap">
         <header class="sec-head">
-          <p class="sec-id">&gt;seq_05 | toolkit</p>
+          <p class="sec-id">&gt;seq_06 | toolkit</p>
           <h2 class="sec-title" id="toolkit-title" data-i18n="toolkit.title">Periodic table of my toolkit</h2>
         </header>
         <div class="ptable" id="ptable" role="list"></div>
@@ -257,32 +287,33 @@
     <section class="section section--grid" id="experience" aria-labelledby="experience-title">
       <div class="wrap grid-2">
         <header class="sec-head">
-          <p class="sec-id">&gt;seq_06 | experience</p>
-          <h2 class="sec-title" id="experience-title" data-i18n="exp.title">Experience</h2>
+          <p class="sec-id">&gt;seq_07 | experience</p>
+          <h2 class="sec-title" id="experience-title" data-i18n="exp.title">Scientific Experience</h2>
         </header>
         <ol class="timeline">
           <li class="reveal">
-            <span class="timeline__when" data-i18n="exp.w1">2024 – now</span>
+            <span class="timeline__when" data-i18n="exp.w1">2026 – present</span>
             <div>
-              <h3 class="timeline__role" data-i18n="exp.r1">Content Quality Analyst</h3>
-              <p class="timeline__org">TaskUs Colombia · Medellín</p>
-              <p class="timeline__text" data-i18n="exp.t1">Review 400+ cases a day against detailed client policies, and mentor new analysts.</p>
+              <h3 class="timeline__role" data-i18n="exp.r1">Research Group Member</h3>
+              <p class="timeline__org" data-i18n="exp.o1">Grupo de Inmunología Celular e Inmunogenética (GICIG) · SIU, Faculty of Medicine, University of Antioquia · Medellín</p>
+              <p class="timeline__text" data-i18n="exp.t1">Member of the group since 2026.</p>
             </div>
           </li>
           <li class="reveal">
-            <span class="timeline__when">2022 – 2024</span>
+            <span class="timeline__when" data-i18n="exp.w2">Completed · Jan–Dec 2026</span>
             <div>
-              <h3 class="timeline__role" data-i18n="exp.r2">Bilingual Virtual Assistant</h3>
-              <p class="timeline__org" data-i18n="exp.o2">Freelance · Remote</p>
-              <p class="timeline__text" data-i18n="exp.t2">Scheduling, reports and databases for international clients.</p>
+              <h3 class="timeline__role" data-i18n="exp.r2">Virtual Research Trainee</h3>
+              <p class="timeline__org" data-i18n="exp.o2">The RNA Institute, University at Albany × STEM for Development</p>
+              <p class="timeline__text" data-i18n="exp.t2">One-year mentored virtual training in R programming, data analysis, scientific communication and graduate-school preparation.</p>
+              <a class="timeline__poster" href="../assets/virtual-research-traineeship-2026.jpg" target="_blank" rel="noopener"><img src="../assets/virtual-research-traineeship-2026.jpg" alt="Virtual Research Traineeship 2026 program flyer from STEM for Development and the RNA Institute"></a>
             </div>
           </li>
           <li class="reveal">
-            <span class="timeline__when">2021 – 2022</span>
+            <span class="timeline__when" data-i18n="exp.w3">2022–2025</span>
             <div>
-              <h3 class="timeline__role" data-i18n="exp.r3">Customer Service Representative</h3>
-              <p class="timeline__org">Sykes Colombia · Santa Marta</p>
-              <p class="timeline__text" data-i18n="exp.t3">Supported U.S. patients in a HIPAA-regulated health-care setting.</p>
+              <h3 class="timeline__role" data-i18n="exp.r3">Inmunovirología Research Group Member</h3>
+              <p class="timeline__org" data-i18n="exp.o3">Inmunovirología Group · SIU, Faculty of Medicine, University of Antioquia · Medellín</p>
+              <p class="timeline__text" data-i18n="exp.t3">Three years as a member of the research group.</p>
             </div>
           </li>
         </ol>
@@ -293,7 +324,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <canvas id="petri" class="contact__canvas" aria-hidden="true"></canvas>
       <div class="wrap contact__inner reveal">
-        <p class="sec-id">&gt;seq_07 | contact</p>
+        <p class="sec-id">&gt;seq_08 | contact</p>
         <h2 class="contact__title" id="contact-title" data-i18n="contact.title">Let's grow something together.</h2>
         <p class="contact__text" data-i18n="contact.text">I'm glad to chat about bioinformatics, infection biology, or working together on open-data analyses. GitHub is the best place to find me.</p>
         <a class="btn btn--primary btn--lg" href="https://github.com/gabrielleondev" rel="me">
@@ -312,7 +343,7 @@
     </div>
   </footer>
 
-  <script src="lab.js?v=2" defer></script>
+  <script src="lab.js?v=3" defer></script>
 </body>
 </html>
 

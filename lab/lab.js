@@ -17,7 +17,7 @@
      ------------------------------------------------------------------ */
   var ES = {
     "skip": "Saltar al contenido",
-    "nav.about": "Sobre mí", "nav.research": "Investigación", "nav.ai": "IA × Bio",
+    "nav.about": "Sobre mí", "nav.research": "Investigación", "nav.scientific": "Ciencia", "nav.ai": "IA × Bio",
     "nav.toolkit": "Herramientas", "nav.contact": "Contacto", "nav.status": "pipeline en marcha",
 
     "hero.eyebrow": "biología computacional · IA · infección",
@@ -54,21 +54,31 @@
     "ai.l3": "Modelos que un biólogo pueda leer y cuestionar",
     "ai.in": "genes", "ai.hidden": "capas ocultas", "ai.out": "fenotipo",
 
-    "projects.title": "Proyectos",
+    "scientific.title": "Ciencia",
+    "scientific.tbTitle": "Firmas de interferón tipo I en tuberculosis",
+    "scientific.tbText": "Reanálisis y validación independiente de firmas de interferón tipo I en cohortes públicas de tuberculosis.",
+    "scientific.scTitle": "Atlas Unicelular de la Infección por Dengue",
+    "scientific.scText": "Reanálisis entre cohortes de datos públicos de RNA-seq unicelular de PBMC de Colombia, Tailandia y una cohorte DENV-1.",
+    "scientific.scTag": "RNA-seq unicelular", "scientific.privateRepo": "Ver repositorio privado",
+
+    "projects.title": "Otros proyectos",
     "projects.ogl": "Un editor de escenas 3D escrito en Python con OpenGL. Carga modelos .obj con texturas y colores por vértice, los mueve con gizmos en pantalla, agrega luces de colores y permite recorrer la escena con una cámara tipo FPS. Las escenas se guardan en JSON para que otros programas las carguen.",
     "projects.tag3d": "Gráficos 3D", "projects.view": "Ver en GitHub",
-    "projects.scTitle": "Atlas unicelular de la infección por dengue",
-    "projects.scText": "Reanálisis entre cohortes de datos públicos de RNA-seq unicelular de PBMC, integrando estudios de Colombia, Tailandia y una cohorte DENV-1 para explorar estados inmunitarios reproducibles.",
-    "projects.scTag": "RNA-seq unicelular", "projects.privateRepo": "Ver repositorio privado",
     "projects.soonTitle": "Vienen más", "projects.soon": "Aquí irán apareciendo nuevos análisis y herramientas a medida que los publique en GitHub.",
     "projects.all": "Todos los repositorios",
 
     "toolkit.title": "Tabla periódica de mis herramientas",
 
-    "exp.title": "Experiencia", "exp.w1": "2024 – hoy",
-    "exp.r1": "Analista de calidad de contenido", "exp.t1": "Reviso más de 400 casos al día contra políticas detalladas del cliente y acompaño a analistas nuevos.",
-    "exp.r2": "Asistente virtual bilingüe", "exp.o2": "Independiente · Remoto", "exp.t2": "Agendas, reportes y bases de datos para clientes internacionales.",
-    "exp.r3": "Representante de servicio al cliente", "exp.t3": "Atención a pacientes de EE. UU. en un entorno de salud regulado por HIPAA.",
+    "exp.title": "Experiencia Científica", "exp.w1": "2026–presente",
+    "exp.r1": "Integrante de grupo de investigación",
+    "exp.o1": "Grupo de Inmunología Celular e Inmunogenética (GICIG) · SIU, Facultad de Medicina, Universidad de Antioquia · Medellín",
+    "exp.t1": "Integrante del grupo desde 2026.",
+    "exp.w2": "Completado · ene–dic 2026", "exp.r2": "Virtual Research Trainee",
+    "exp.o2": "The RNA Institute, University at Albany × STEM for Development",
+    "exp.t2": "Programa virtual de investigación de un año con mentoría y formación en R, análisis de datos, comunicación científica y preparación para estudios de posgrado.",
+    "exp.w3": "2022–2025", "exp.r3": "Integrante del Grupo de Inmunovirología",
+    "exp.o3": "Grupo de Inmunovirología · SIU, Facultad de Medicina, Universidad de Antioquia · Medellín",
+    "exp.t3": "Tres años como integrante del grupo de investigación.",
 
     "contact.title": "Hagamos crecer algo juntos.",
     "contact.text": "Con gusto converso sobre bioinformática, biología de las infecciones o colaborar en análisis con datos abiertos. GitHub es el mejor lugar para encontrarme.",
