@@ -1,4 +1,4 @@
-/* Gabriel Leon — personal site
+/* Gabriel Leon: personal site
    Idioma (EN/ES), tema claro/oscuro, menú móvil, animaciones y el gráfico del encabezado. */
 (function () {
   "use strict";
@@ -26,13 +26,13 @@
     "nav.contact": "Contacto",
 
     "hero.eyebrow": "Microbiología y Bioanálisis · Bioinformática",
-    "hero.lead": "Estudio microbiología en la Universidad de Antioquia y uso Python y R para leer lo que una infección deja escrito en la sangre.",
+    "hero.lead": "Estudio Microbiología y Bioanálisis en la Universidad de Antioquia. Uso Python y R para analizar datos públicos sobre la respuesta del huésped a las infecciones.",
     "hero.cta": "Ver mi investigación",
     "hero.meta": "Medellín, Colombia · Español e inglés",
 
     "about.title": "Sobre mí",
-    "about.p1": "Soy estudiante de Microbiología y Bioanálisis en la Universidad de Antioquia, en Medellín, Colombia. Me atrae el punto donde el laboratorio se encuentra con el computador: usar datos públicos y código reproducible para entender cómo responde el cuerpo a una infección.",
-    "about.p2": "Mientras estudio he trabajado en calidad de datos y atención bilingüe, revisando cientos de casos al día contra reglas detalladas. Ese hábito de revisar cada registro con cuidado es el mismo que llevo al análisis.",
+    "about.p1": "Estudio Microbiología y Bioanálisis en la Universidad de Antioquia, en Medellín. Me interesa combinar el trabajo de laboratorio con el análisis de datos para estudiar cómo responde el huésped a las infecciones.",
+    "about.p2": "Durante mis estudios también he trabajado en calidad de datos y atención bilingüe, revisando cientos de casos al día según reglas detalladas. Esa experiencia me ha enseñado a trabajar con los datos de forma cuidadosa y constante.",
     "about.f1k": "Estudios",
     "about.f1v": "Microbiología y Bioanálisis, Universidad de Antioquia (en curso)",
     "about.f2k": "Ciudad",
@@ -45,8 +45,8 @@
     "research.status": "En curso",
     "research.where": "Proyecto independiente · 2026",
     "research.ptitle": "Firmas de interferón tipo I en tuberculosis",
-    "research.p1": "Este proyecto examina señales de expresión génica del hospedero asociadas con tuberculosis activa, infección latente y respuesta al tratamiento. Es la fase de tuberculosis de una línea de investigación más amplia sobre leishmaniasis cutánea.",
-    "research.p2": "El trabajo actual reanaliza cohortes públicas de RNA-seq y microarreglos, puntúa cada cohorte por separado y comprueba los hallazgos en estudios independientes.",
+    "research.p1": "Analizo patrones de expresión génica del huésped asociados con tuberculosis activa, infección latente y respuesta al tratamiento. Este proyecto corresponde a la fase de tuberculosis de una línea de investigación más amplia sobre leishmaniasis cutánea.",
+    "research.p2": "Reanalizo por separado cohortes públicas de RNA-seq y microarreglos, calculo puntajes de conjuntos de genes dentro de cada cohorte y comparo los resultados con estudios independientes.",
     "research.s1t": "Cohortes públicas",
     "research.s1d": "Datos de RNA-seq y microarreglos de NCBI GEO",
     "research.s2t": "Puntajes por conjunto de genes",
@@ -55,23 +55,23 @@
     "research.s3d": "Curvas ROC con intervalos de confianza por bootstrap",
     "research.s4t": "Validación independiente",
     "research.s4d": "Cada resultado se comprueba de nuevo en otras cohortes",
-    "research.note": "Reproducible en Python y R. El repositorio de análisis es privado mientras se preparan los resultados.",
+    "research.note": "El análisis es reproducible en Python y R. El repositorio permanecerá privado mientras preparo los resultados.",
     "research.repoLink": "Ver repositorio privado",
 
     "scientific.title": "Ciencia",
     "scientific.tbTitle": "Firmas de interferón tipo I en tuberculosis",
-    "scientific.tbText": "Reanálisis y validación independiente de firmas de interferón tipo I en cohortes públicas de tuberculosis.",
+    "scientific.tbText": "Comparo firmas de interferón tipo I entre cohortes públicas de tuberculosis y evalúo los resultados en estudios independientes.",
     "scientific.scTitle": "Atlas Unicelular de la Infección por Dengue",
-    "scientific.scText": "Reanálisis entre cohortes de datos públicos de RNA-seq unicelular de PBMC de Colombia, Tailandia y una cohorte DENV-1.",
+    "scientific.scText": "Comparo datos públicos de RNA-seq unicelular de PBMC de Colombia y Tailandia con una cohorte DENV-1.",
     "scientific.scTag": "RNA-seq unicelular",
     "scientific.privateRepo": "Ver repositorio privado",
 
     "projects.title": "Otros proyectos",
-    "projects.ogl": "Un editor de escenas 3D escrito en Python con OpenGL. Carga modelos .obj con texturas y colores por vértice, los mueve con gizmos en pantalla, agrega luces de colores y permite recorrer la escena con una cámara tipo FPS. Las escenas se guardan en JSON para que otros programas las carguen.",
+    "projects.ogl": "Editor de escenas 3D hecho con Python y OpenGL. Carga modelos .obj con texturas, permite moverlos con controles en pantalla, añadir luces de colores y recorrer la escena con una cámara FPS. Guarda las escenas en JSON para que otros programas puedan abrirlas.",
     "projects.tag3d": "Gráficos 3D",
     "projects.view": "Ver en GitHub",
     "projects.soonTitle": "Vienen más",
-    "projects.soon": "Aquí irán apareciendo nuevos análisis y herramientas a medida que los publique en GitHub.",
+    "projects.soon": "Añadiré aquí nuevos análisis y herramientas a medida que los publique en GitHub.",
     "projects.all": "Todos los repositorios",
 
     "toolkit.title": "Herramientas",
@@ -106,7 +106,7 @@
     "exp.t3": "Tres años como asistente de laboratorio e investigación.",
 
     "contact.title": "Hablemos de ciencia.",
-    "contact.text": "Con gusto converso sobre bioinformática, biología de las infecciones o colaborar en análisis con datos abiertos. GitHub es el mejor lugar para encontrarme.",
+    "contact.text": "Podemos conversar sobre bioinformática, biología de las infecciones y análisis de datos abiertos. Me puedes encontrar en GitHub.",
 
     "footer.built": "HTML, CSS y JavaScript sin frameworks · Publicado en GitHub Pages",
     "footer.top": "Volver arriba ↑"

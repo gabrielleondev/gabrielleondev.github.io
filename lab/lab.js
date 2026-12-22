@@ -1,4 +1,4 @@
-/* Gabriel Leon — versión "lab"
+/* Gabriel Leon: versión "lab"
    Idioma, tema, menú y cinco animaciones: hélice de ADN, cinta de secuencia,
    mapa de calor que se agrupa solo, red neuronal y bacterias que se dividen. */
 (function () {
@@ -21,14 +21,14 @@
     "nav.toolkit": "Herramientas", "nav.contact": "Contacto", "nav.status": "pipeline en marcha",
 
     "hero.eyebrow": "biología computacional · IA · infección",
-    "hero.lead": "Estudiante de microbiología en la Universidad de Antioquia. Escribo Python y R para leer la respuesta del huésped a la infección en datos transcriptómicos públicos, y voy rumbo a la IA aplicada a la biología.",
+    "hero.lead": "Estudio Microbiología y Bioanálisis en la Universidad de Antioquia. Uso Python y R para analizar datos transcriptómicos públicos y estudiar la respuesta del huésped a la infección. También me interesa aplicar IA a la biología.",
     "hero.cta": "Abrir el cuaderno de laboratorio",
     "hero.hint": "pasa el cursor para separar las hebras",
     "hud.pos": "pos", "hud.pair": "par",
 
     "about.title": "Sobre mí",
-    "about.p1": "Soy estudiante de Microbiología y Bioanálisis en la Universidad de Antioquia, en Medellín, Colombia. Me atrae el punto donde el laboratorio se encuentra con el computador: usar datos públicos y código reproducible para entender cómo responde el cuerpo a una infección.",
-    "about.p2": "Mientras estudio he trabajado en calidad de datos y atención bilingüe, revisando cientos de casos al día contra reglas detalladas. Ese hábito de revisar cada registro con cuidado es el mismo que llevo al análisis.",
+    "about.p1": "Estudio Microbiología y Bioanálisis en la Universidad de Antioquia, en Medellín. Me interesa combinar el trabajo de laboratorio con el análisis de datos para estudiar cómo responde el huésped a las infecciones.",
+    "about.p2": "Durante mis estudios también he trabajado en calidad de datos y atención bilingüe, revisando cientos de casos al día según reglas detalladas. Esa experiencia me ha enseñado a trabajar con los datos de forma cuidadosa y constante.",
     "about.sample": "MUESTRA",
     "about.f1k": "Estudios", "about.f1v": "Microbiología y Bioanálisis, Universidad de Antioquia (en curso)",
     "about.f2k": "Ciudad", "about.f3k": "Idiomas", "about.f3v": "Español (nativo) · Inglés (C1)",
@@ -36,35 +36,35 @@
 
     "research.title": "Investigación", "research.status": "En curso",
     "research.ptitle": "Firmas de interferón tipo I en tuberculosis",
-    "research.p1": "Este proyecto examina señales de expresión génica del hospedero asociadas con tuberculosis activa, infección latente y respuesta al tratamiento. Es la fase de tuberculosis de una línea de investigación más amplia sobre leishmaniasis cutánea.",
-    "research.p2": "El trabajo actual reanaliza cohortes públicas de RNA-seq y microarreglos, puntúa cada cohorte por separado y comprueba los hallazgos en estudios independientes.",
+    "research.p1": "Analizo patrones de expresión génica del huésped asociados con tuberculosis activa, infección latente y respuesta al tratamiento. Este proyecto corresponde a la fase de tuberculosis de una línea de investigación más amplia sobre leishmaniasis cutánea.",
+    "research.p2": "Reanalizo por separado cohortes públicas de RNA-seq y microarreglos, calculo puntajes de conjuntos de genes dentro de cada cohorte y comparo los resultados con estudios independientes.",
     "research.s1t": "Cohortes públicas", "research.s1d": "Datos de RNA-seq y microarreglos de NCBI GEO",
     "research.s2t": "Puntajes por conjunto de genes", "research.s2d": "z-scores dentro de cada cohorte, sin mezclar estudios",
     "research.s3t": "Desempeño diagnóstico", "research.s3d": "Curvas ROC con intervalos de confianza por bootstrap",
     "research.s4t": "Validación independiente", "research.s4d": "Cada resultado se comprueba de nuevo en otras cohortes",
-    "research.note": "Reproducible en Python y R. El repositorio de análisis es privado mientras se preparan los resultados.",
+    "research.note": "El análisis es reproducible en Python y R. El repositorio permanecerá privado mientras preparo los resultados.",
     "research.repoLink": "Ver repositorio privado",
     "research.hmShuffled": "muestras desordenadas", "research.hmClustering": "agrupando…",
     "research.hmClustered": "agrupadas · k = 3", "research.hmAxis": "genes × muestras",
 
     "ai.title": "IA × Biología",
-    "ai.p1": "Hacia dónde voy: aprendizaje automático sobre datos biológicos. Un perfil de expresión son miles de medidas por paciente, justo el tipo de señal en que los modelos son buenos, siempre que cada resultado se valide con el mismo cuidado que en el laboratorio.",
-    "ai.l1": "Clasificadores construidos sobre firmas génicas",
-    "ai.l2": "Validación honesta en cohortes independientes",
-    "ai.l3": "Modelos que un biólogo pueda leer y cuestionar",
+    "ai.p1": "Me interesa aplicar aprendizaje automático al análisis de datos biológicos. Cada perfil de expresión génica contiene miles de mediciones por paciente. Quiero aprender a identificar patrones útiles y comprobarlos en cohortes independientes.",
+    "ai.l1": "Clasificadores basados en firmas de expresión génica",
+    "ai.l2": "Validación en cohortes independientes",
+    "ai.l3": "Modelos interpretables que los biólogos puedan revisar",
     "ai.in": "genes", "ai.hidden": "capas ocultas", "ai.out": "fenotipo",
 
     "scientific.title": "Ciencia",
     "scientific.tbTitle": "Firmas de interferón tipo I en tuberculosis",
-    "scientific.tbText": "Reanálisis y validación independiente de firmas de interferón tipo I en cohortes públicas de tuberculosis.",
+    "scientific.tbText": "Comparo firmas de interferón tipo I entre cohortes públicas de tuberculosis y evalúo los resultados en estudios independientes.",
     "scientific.scTitle": "Atlas Unicelular de la Infección por Dengue",
-    "scientific.scText": "Reanálisis entre cohortes de datos públicos de RNA-seq unicelular de PBMC de Colombia, Tailandia y una cohorte DENV-1.",
+    "scientific.scText": "Comparo datos públicos de RNA-seq unicelular de PBMC de Colombia y Tailandia con una cohorte DENV-1.",
     "scientific.scTag": "RNA-seq unicelular", "scientific.privateRepo": "Ver repositorio privado",
 
     "projects.title": "Otros proyectos",
-    "projects.ogl": "Un editor de escenas 3D escrito en Python con OpenGL. Carga modelos .obj con texturas y colores por vértice, los mueve con gizmos en pantalla, agrega luces de colores y permite recorrer la escena con una cámara tipo FPS. Las escenas se guardan en JSON para que otros programas las carguen.",
+    "projects.ogl": "Editor de escenas 3D hecho con Python y OpenGL. Carga modelos .obj con texturas, permite moverlos con controles en pantalla, añadir luces de colores y recorrer la escena con una cámara FPS. Guarda las escenas en JSON para que otros programas puedan abrirlas.",
     "projects.tag3d": "Gráficos 3D", "projects.view": "Ver en GitHub",
-    "projects.soonTitle": "Vienen más", "projects.soon": "Aquí irán apareciendo nuevos análisis y herramientas a medida que los publique en GitHub.",
+    "projects.soonTitle": "Vienen más", "projects.soon": "Añadiré aquí nuevos análisis y herramientas a medida que los publique en GitHub.",
     "projects.all": "Todos los repositorios",
 
     "toolkit.title": "Tabla periódica de mis herramientas",
@@ -80,8 +80,8 @@
     "exp.o3": "Grupo de Inmunovirología · SIU, Facultad de Medicina, Universidad de Antioquia · Medellín",
     "exp.t3": "Tres años como asistente de laboratorio e investigación.",
 
-    "contact.title": "Hagamos crecer algo juntos.",
-    "contact.text": "Con gusto converso sobre bioinformática, biología de las infecciones o colaborar en análisis con datos abiertos. GitHub es el mejor lugar para encontrarme.",
+    "contact.title": "Hablemos de investigación.",
+    "contact.text": "Podemos conversar sobre bioinformática, biología de las infecciones y análisis de datos abiertos. Me puedes encontrar en GitHub.",
     "footer.built": "HTML, CSS y JS escritos a mano · GitHub Pages",
     "footer.top": "Volver arriba ↑"
   };
